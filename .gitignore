@@ -1,0 +1,5 @@
+/backups
+**/data/
+.env
+*.bak
+**/promtail-config.yml

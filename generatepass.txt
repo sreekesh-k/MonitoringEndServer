@@ -1,0 +1,6 @@
+openssl rand -hex 16
+
+sudo htpasswd -c /etc/nginx/node-exporter.pass admin
+
+sudo htpasswd -c /etc/nginx/cadvisor.pass admin
+
